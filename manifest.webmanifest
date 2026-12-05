@@ -1,0 +1,66 @@
+{
+  "name": "Iqroh — Learn Qur'anic Reading",
+  "short_name": "Iqroh",
+  "description": "Learn to read the Qur'an, letter by letter, in 40 days. 78 rich lessons, spaced repetition, word-by-word surahs with real recitation — offline-first.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E5B4C",
+  "theme_color": "#0E5B4C",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": [
+    "education",
+    "books"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Continue learning",
+      "url": "/curriculum",
+      "description": "Open the curriculum"
+    },
+    {
+      "name": "Review deck",
+      "url": "/review",
+      "description": "Start a spaced review session"
+    },
+    {
+      "name": "Search",
+      "url": "/search",
+      "description": "Search the whole curriculum"
+    },
+    {
+      "name": "Progress",
+      "url": "/progress",
+      "description": "See your progress and achievements"
+    }
+  ]
+}
